@@ -13,7 +13,7 @@ body{background:#f2f7fb;font-family:sans-serif}
 .site{color:#2456c8;font-weight:bold;font-size:24px;border-bottom:1px solid #c9d6ee;padding-bottom:8px}
 .label{color:#1a9e6b;font-weight:bold;margin-top:24px}
 h1{font-size:44px;margin:4px 0}
-.sns span{display:inline-block;background:#111;color:#fff;border-radius:50%;width:44px;height:44px;line-height:44px;text-align:center;font-weight:bold;margin-right:10px}
+.sns span{display:inline-flex;align-items:center;justify-content:center;background:#111;border-radius:50%;width:44px;height:44px;margin-right:10px}
 .wrap img.banner{width:100%;border-radius:16px;margin:24px 0}
 #search{width:100%;padding:14px 20px;border-radius:999px;border:1px solid #c9d6ee;font-size:16px;box-sizing:border-box}
 .tags{margin:16px 0}
@@ -29,10 +29,10 @@ h1{font-size:44px;margin:4px 0}
 <div class="site">PE-AIO Showcase | 関連記事</div>
 <div class="label">プロトコルエンジニアリング</div>
 <div class="sns">
-<a href="https://x.com/3wip_eito" aria-label="X"><span>𝕏</span></a>
-<a href="https://www.instagram.com/3wip_eito" aria-label="Instagram"><span>◎</span></a>
-<a href="https://www.threads.com/@3wip_eito" aria-label="Threads"><span>@</span></a>
-<a href="https://www.youtube.com/@eito.atsuta" aria-label="YouTube"><span>▶</span></a>
+<a href="https://x.com/3wip_eito" aria-label="X"><span><img src="https://cdn.simpleicons.org/x/white" alt="X" width="20" height="20"></span></a>
+<a href="https://www.instagram.com/3wip_eito" aria-label="Instagram"><span><img src="https://cdn.simpleicons.org/instagram/white" alt="Instagram" width="20" height="20"></span></a>
+<a href="https://www.threads.com/@3wip_eito" aria-label="Threads"><span><img src="https://cdn.simpleicons.org/threads/white" alt="Threads" width="20" height="20"></span></a>
+<a href="https://www.youtube.com/@eito.atsuta" aria-label="YouTube"><span><img src="https://cdn.simpleicons.org/youtube/white" alt="YouTube" width="20" height="20"></span></a>
 </div>
 <img class="banner" src="pe-aio-gateway-header.jpg" alt="星座型PE-AIOと3キャラクター">
 <input id="search" type="search" placeholder="検索：キーワードを入力">
