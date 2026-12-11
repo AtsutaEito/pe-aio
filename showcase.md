@@ -29,10 +29,10 @@ h1{font-size:44px;margin:4px 0}
 <div class="site">PE-AIO Showcase | 関連記事</div>
 <div class="label">プロトコルエンジニアリング</div>
 <div class="sns">
-<a href="https://x.com/3wip_eito" aria-label="X"><span><img src="https://cdn.simpleicons.org/x/white" alt="X" width="20" height="20"></span></a>
-<a href="https://www.instagram.com/3wip_eito" aria-label="Instagram"><span><img src="https://cdn.simpleicons.org/instagram/white" alt="Instagram" width="20" height="20"></span></a>
-<a href="https://www.threads.com/@3wip_eito" aria-label="Threads"><span><img src="https://cdn.simpleicons.org/threads/white" alt="Threads" width="20" height="20"></span></a>
-<a href="https://www.youtube.com/@eito.atsuta" aria-label="YouTube"><span><img src="https://cdn.simpleicons.org/youtube/white" alt="YouTube" width="20" height="20"></span></a>
+<a href="https://x.com/3wip_eito" aria-label="X"><span><img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/x.svg" alt="X" width="20" height="20" style="filter:invert(1)"></span></a>
+<a href="https://www.instagram.com/3wip_eito" aria-label="Instagram"><span><img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/instagram.svg" alt="Instagram" width="20" height="20" style="filter:invert(1)"></span></a>
+<a href="https://www.threads.com/@3wip_eito" aria-label="Threads"><span><img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/threads.svg" alt="Threads" width="20" height="20" style="filter:invert(1)"></span></a>
+<a href="https://www.youtube.com/@eito.atsuta" aria-label="YouTube"><span><img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/youtube.svg" alt="YouTube" width="20" height="20" style="filter:invert(1)"></span></a>
 </div>
 <img class="banner" src="pe-aio-gateway-header.jpg" alt="星座型PE-AIOと3キャラクター">
 <input id="search" type="search" placeholder="検索：キーワードを入力">
