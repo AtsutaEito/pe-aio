@@ -18,7 +18,7 @@ h1{font-size:52px;margin:4px 0}
 <div class="site">PE-AIO | プロトコルエンジニアリング AIO ゲートウェイ</div>
 <div class="label">プロトコルエンジニアリング</div>
 <h1>PE-AIO</h1>
-<img src="images/header.jpg" alt="星座型PE-AIOと3キャラクター。プロトコルエンジニアリング AIO ゲートウェイ" style="width:100%;border-radius:16px">
+<img src="pe-aio-gateway-header.jpg" alt="星座型PE-AIOと3キャラクター。プロトコルエンジニアリング AIO ゲートウェイ" style="width:100%;border-radius:16px">
 <div class="def">AIが発見し、正確に構造を読み取り、出典として参照しやすい知性空間の設計。</div>
 <div class="cards">
 <a class="card" href="pe-aio.html"><b>PE-AIO本論</b><span>恒星系フレームワーク</span></a>
