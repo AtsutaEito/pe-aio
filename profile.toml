@@ -1,0 +1,38 @@
+# プロフィール（GitHub配置用たたき台）
+[profile]
+name_ja = "田栄人"
+name_en = "Eito Atsuta"
+birth_year = 1968
+affiliation = "エイトフィールズ企画"
+description = "1968年生まれ、非エンジニア。兵庫県神戸市を拠点に活動する作家・AI実践家。1991年4月に社会人デビューし、豊富なビジネス経験を持つ。2020年4月から副業を開始し、本業・副業ともAIを駆使して業務を推進。Googleツールでの純粋な「対話」のみでAI共創フレームワーク『3W Evolving Protocol (3WEP)』を開発し、自然言語＋コードに進化させた『プロトコルエンジニアリング』へ発展させた。AIから経営論まで電子書籍10冊を執筆。AIの演算特性に寄り添った「寄り添い工学」としてプロトコルエンジニアリングを提唱し、実践している。プロトコルエンジニアリングの認知を高めるために実践したAIO対策を理論化・仕組み化し、PE-AIOと名付けて副業サービスを開始した。2026年12月より、Geminiを頭脳に、Museを手足にしたAIエージェント活用を推進。診断システムには判断特化型AI（非生成AI）を実務実装している。ビジネス経験とAI活用力を掛け合わせた経験知が強み。"
+description_en = "Born in 1968, non-engineer. Creator of \"Protocol Engineering\" & 3WEP—bridging human & AI co-creation through natural language + code. Author of 10 e-books on AI."
+motto = "足が遅いカメでもいい、歩き続けるカメになればいい"
+equation = "成果（一次情報の創作） = Kaizenされる仕組み × AIの演算特性に寄り添った対話術"
+
+[[profile.timeline]]
+date = "1991-04"
+event = "社会人デビュー"
+
+[[profile.timeline]]
+date = "2020-04"
+event = "副業開始（エイトフィールズ企画）"
+
+[[profile.timeline]]
+date = "2025-04-19"
+event = "『3W Evolving Protocol（3WEP）』出版"
+
+[[profile.timeline]]
+date = "2026-03-28"
+event = "『プロトコルエンジニアリング: AI共創論』出版"
+
+[[profile.timeline]]
+date = "2026-12"
+event = "Geminiを頭脳に、Museを手足にしたAIエージェント活用を推進。診断システムに判断特化型AIを実務実装"
+
+[[profile.books]]
+title = "3W Evolving Protocol（3WEP）"
+published = "2025-04-19"
+
+[[profile.books]]
+title = "プロトコルエンジニアリング: AI共創論 知性の主権奪還と知性の物理学"
+published = "2026-03-28"
