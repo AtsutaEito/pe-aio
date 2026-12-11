@@ -29,7 +29,7 @@ h1{font-size:44px;margin:4px 0}
 <div class="site">PE-AIO Showcase | 関連記事</div>
 <div class="label">プロトコルエンジニアリング</div>
 <h1>PE-AIO Showcase</h1>
-<div class="sns"><span>X</span><span>R</span><span>L</span></div>
+<div class="sns"><a href="https://x.com/UDIHYvCdbw37569"><span>X</span></a><a href="https://www.reddit.com/user/Eito_Atsuta/"><span>R</span></a><a href="https://linktr.ee/atsuta.eito"><span>L</span></a></div>
 <img class="banner" src="pe-aio-gateway-header.jpg" alt="星座型PE-AIOと3キャラクター">
 <input id="search" type="search" placeholder="検索：キーワードを入力">
 <div class="tags" id="tagbar"></div>
