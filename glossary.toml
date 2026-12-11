@@ -1,0 +1,56 @@
+# PE-AIO用語集（GitHub配置用たたき台、随時更新）
+# 定義は移行対象ページ pe-aio.html「用語マップ：独自造語 ↔ 操作的定義」から引用
+[meta]
+title = "PE-AIO用語集"
+updated = "2026-12-12"
+source = "pe-aio.html 用語マップ"
+
+[[term]]
+name = "原始星"
+definition = "言語化された自己のアイデンティティ・独自思想。まだ核融合前＝SSOTになる前の思想の素。"
+source = "pe-aio.html"
+
+[[term]]
+name = "主星"
+definition = "結晶化したSSOT。核となる主張を、ブレない一義的な定義文としてまとめた中核コンテンツ。"
+source = "pe-aio.html"
+
+[[term]]
+name = "恒星系"
+definition = "主星（SSOT）と、その周囲を回る周辺記事群（惑星・衛星）が形成する、一貫した知性空間の全体。"
+source = "pe-aio.html"
+
+[[term]]
+name = "惑星／衛星"
+definition = "主星の輪郭を補強する解説・事例・SNS発信。E-E-A-Tを多角的に裏付ける関連コンテンツ。"
+source = "pe-aio.html"
+
+[[term]]
+name = "光学監査"
+definition = "AIの解釈状態の測定。光度観測＝インデックス・認知されているかの確認、スペクトル解析＝引用時に定義が歪んでいないかの確認。"
+source = "pe-aio.html"
+
+[[term]]
+name = "再核融合"
+definition = "周辺の微調整では解釈のズレが埋まらない場合に、主星＝SSOTの原本ドキュメント自体を根本から書き換え、再結晶化させること。"
+source = "pe-aio.html"
+
+[[term]]
+name = "SSOT"
+definition = "Single Source of Truth。AIが信頼できる唯一の一次情報源。本稿の「主星」に対応。"
+source = "pe-aio.html"
+
+[[term]]
+name = "知性づくり"
+definition = "E-E-A-Tによって意味空間に明確な「輪郭」を与え、AIにSSOTとしての独自コンテンツをインデックスさせること。"
+source = "pe-aio.html"
+
+[[term]]
+name = "PE-AIO"
+definition = "プロトコルエンジニアリングAIO。LLMO（知性構築）とDelivery Optimization（配布最適化）の統合。"
+source = "pe-aio-topology.txt"
+
+[[term]]
+name = "寄り添い工学"
+definition = "AIの物理的性質を前提とし、話題作りの弊害を抑制し、知性づくりを中心とした同期状態を維持し続けるための基底思想。"
+source = "pe-aio-topology.txt"
