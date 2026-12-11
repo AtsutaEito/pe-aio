@@ -36,17 +36,14 @@ h1{font-size:44px;margin:4px 0}
 <button id="alltags">全てのタグを見る</button>
 <h2>関連記事一覧</h2>
 <div id="cards">
-<div class="card" data-tags="診断システム 連載 note">
+{% for post in site.posts %}
+<div class="card" data-tags="{{ post.tags | join: ' ' }}">
 <div class="thumb">ヘッダー画像サムネイル</div>
-<h2>第1話「話題づくり」から「知性づくり」へ</h2>
-<p>診断システムの全体像と三者の役割。</p>
-<span class="chip">診断システム</span><span class="chip">連載</span><span class="chip">note</span><span class="chip">2026-12-xx</span>
+<h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+<p>{{ post.description }}</p>
+{% for tag in post.tags %}<span class="chip">{{ tag }}</span>{% endfor %}<span class="chip">{{ post.date | date: "%Y-%m-%d" }}</span>
 </div>
-<div class="card" data-tags="診断システム 連載 Qiita">
-<div class="thumb">ヘッダー画像サムネイル</div>
-<h2>第2話 AIとの衝突から『真の四象限』が見えた</h2>
-<p>Decision 1で最初の81.5点を測るまで。</p>
-<span class="chip">診断システム</span><span class="chip">連載</span><span class="chip">Qiita</span><span class="chip">2026-12-xx</span>
+{% endfor %}
 </div>
 </div>
 </div>
