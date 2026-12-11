@@ -3,3 +3,4 @@ description: "PE-AIO（プロトコルエンジニアリングAIO）のゲート
 baseurl: "/pe-aio"
 plugins:
   - jekyll-sitemap
+future: true

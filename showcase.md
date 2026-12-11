@@ -50,7 +50,6 @@ h1{font-size:44px;margin:4px 0}
 {% endfor %}
 </div>
 </div>
-</div>
 <script>
 var cards=[].slice.call(document.querySelectorAll('.card'));
 var counts={};
