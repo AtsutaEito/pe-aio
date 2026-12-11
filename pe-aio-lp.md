@@ -2,6 +2,12 @@
 layout: default
 title: "プロトコルエンジニアリングAIO｜ペアイオ"
 ---
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P2XNZ2KB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 
 # プロトコルエンジニアリングAIO｜ペアイオ
 

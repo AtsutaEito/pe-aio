@@ -1,6 +1,12 @@
 ---
 title: PE-AIO Showcase | 関連記事
 ---
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P2XNZ2KB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 
 # PE-AIO Showcase
 

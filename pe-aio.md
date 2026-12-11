@@ -1,3 +1,9 @@
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P2XNZ2KB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 # PE-AIO解説：恒星系（スターシステム）創成
 
 プロトコルエンジニアリング（PE）とは、有機的な思考をもつ人間と、直線的な思考をもつAIが、自然言語による説得と構造化データ（プロトコル）をハイブリッドに用いることで、「話題づくり（Buzz）」から「知性づくり（Formation）」へのシフトを実現する手法である。

@@ -3,6 +3,12 @@ layout: default
 title: PE-AIO | プロトコルエンジニアリングAIO公式仕様
 description: 次世代の推論エンジンに最適化された、新次元のAIO（AI検索最適化）エンジニアリング・サービス「PE-AIO（ペアイオ）」の公式仕様およびサービスメニュー体系。
 ---
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P2XNZ2KB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 
 # プロトコルエンジニアリングAIO (PE-AIO)
 
