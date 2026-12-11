@@ -20,8 +20,8 @@ body{background:#070d24;font-family:sans-serif;margin:0}
 <a class="card" href="pe-aio-topology.html"><b>PE-AIOトポロジー</b><span>AIOサービスの考え方</span></a>
 <a class="card" href="pe-aio-topology.txt"><b>PE-AIOトポロジー txt</b><span>AI可読テキスト</span></a>
 <a class="card" href="showcase.html"><b>PE-AIOショーケース</b><span>CMS型・今後も拡張</span></a>
-<a class="card" href="glossary.toml"><b>用語集</b><span>TOML・随時更新</span></a>
-<a class="card" href="profile.toml"><b>プロフィール</b><span>田栄人（Eito Atsuta）</span></a>
+<a class="card" href="https://raw.githubusercontent.com/AtsutaEito/pe-aio/main/glossary.toml"><b>用語集</b><span>TOML・随時更新</span></a>
+<a class="card" href="https://raw.githubusercontent.com/AtsutaEito/pe-aio/main/profile.toml"><b>プロフィール</b><span>田栄人（Eito Atsuta）</span></a>
 </div>
 <div class="prop">提唱者：田栄人（Eito Atsuta）</div>
 </div>
