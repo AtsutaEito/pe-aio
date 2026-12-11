@@ -29,7 +29,7 @@ h1{font-size:44px;margin:4px 0}
 <div class="site">PE-AIO Showcase | 関連記事</div>
 <div class="label">プロトコルエンジニアリング</div>
 <div class="sns">
-<a href="https://x.com/UDIHYvCdbw37569" aria-label="X"><span>𝕏</span></a>
+<a href="https://x.com/3wip_eito" aria-label="X"><span>𝕏</span></a>
 <a href="https://www.instagram.com/3wip_eito" aria-label="Instagram"><span>◎</span></a>
 <a href="https://www.threads.com/@3wip_eito" aria-label="Threads"><span>@</span></a>
 <a href="https://www.youtube.com/@eito.atsuta" aria-label="YouTube"><span>▶</span></a>
