@@ -1,6 +1,12 @@
 ---
 title: PE-AIO ゲートウェイ
 ---
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P2XNZ2KB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 <style>
 body{background:#070d24;font-family:sans-serif;margin:0}
 .wrap{max-width:1200px;margin:0 auto;padding:0 24px 48px}
