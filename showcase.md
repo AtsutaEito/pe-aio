@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: showcase
 title: PE-AIO Showcase | 関連記事
 description: PE-AIO関連記事のショーケース。記事から積み上げて読む。
 permalink: /showcase.html
