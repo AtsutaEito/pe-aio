@@ -1,12 +1,12 @@
 ---
 layout: default
-title: PE-AIO Showcase | 関連記事
+title: PE-AIOゲートウェイ | 関連記事
 description: PE-AIO関連記事のショーケース。記事から積み上げて読む。
 permalink: /showcase.html
 ---
-<div class="site"><a href="{{ '/' | relative_url }}">PE-AIO Showcase | 関連記事</a></div>
+<div class="site"><a href="{{ '/' | relative_url }}">PE-AIOゲートウェイ | 関連記事</a></div>
 <div class="label">プロトコルエンジニアリング</div>
-<h1>PE-AIO Showcase</h1>
+<h1>PE-AIOゲートウェイ</h1>
 <div class="sns">
 <a href="https://x.com/3wip_eito" target="_blank" rel="noopener" aria-label="X"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.3l7.3-8.3L2.8 2h6.4l4.4 5.9L18.9 2zm-1.1 18h1.7L7.1 3.9H5.3L17.8 20z"/></svg></a>
 <a href="https://www.instagram.com/3wip_eito" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff"/></svg></a>
