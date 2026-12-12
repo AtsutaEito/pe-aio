@@ -133,3 +133,4 @@ atsuta.eito@gmail.com<br>
 ---
 
 Copyright © 2026 Eito Atsuta. All Rights Reserved.
+{% include footer.html %}

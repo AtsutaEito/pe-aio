@@ -857,3 +857,4 @@ const io=new IntersectionObserver(entries=>{
 },{rootMargin:'-25% 0px -65% 0px'});
 sections.forEach(s=>io.observe(s));
 </script>
+{% include footer.html %}

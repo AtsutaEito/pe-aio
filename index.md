@@ -31,3 +31,4 @@ body{background:#070d24;font-family:sans-serif;margin:0}
 </div>
 <div class="prop">提唱者：田栄人（Eito Atsuta）</div>
 </div>
+{% include footer.html %}
