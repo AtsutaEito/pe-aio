@@ -1,4 +1,4 @@
-# PE-AIO spec container template (Container & Capsule Discipline)
+﻿# PE-AIO spec container template (Container & Capsule Discipline)
 # Copy to spec/specs/<document_id>.yaml, fill in, then run:
 #   python3 spec/scripts/build_spec.py
 metadata:

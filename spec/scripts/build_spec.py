@@ -28,7 +28,7 @@ CAPSULE_RE = re.compile(r"^P\d{2}(-C\d{2}(-S\d{2}(-B\d{2})?)?)?$")
 
 
 def check_container(path: Path) -> dict:
-    text = path.read_text(encoding="utf-8")
+    text = path.read_text(encoding="utf-8-sig")
     data = yaml.safe_load(text)
     assert isinstance(data, dict), f"{path.name}: top level is not a mapping"
     meta = data.get("metadata") or {}
@@ -91,8 +91,8 @@ status: <code>{html.escape(str(meta['status']))}</code></p>
 
 def check_registries() -> None:
     for reg in sorted(REGISTRY.glob("*.yml")):
-        yaml.safe_load(reg.read_text(encoding="utf-8"))
-    spec_reg = yaml.safe_load((REGISTRY / "spec-registry.yml").read_text(encoding="utf-8"))
+        yaml.safe_load(reg.read_text(encoding="utf-8-sig"))
+    spec_reg = yaml.safe_load((REGISTRY / "spec-registry.yml").read_text(encoding="utf-8-sig"))
     for entry in spec_reg.get("specifications", []):
         p = ROOT / entry["path"]
         assert p.exists(), f"registry path missing on disk: {entry['path']}"

@@ -1,4 +1,4 @@
-# PE-AIO Spec台帳（YAMLコンテナ管理）
+﻿# PE-AIO Spec台帳（YAMLコンテナ管理）
 # spec/ 配下の仕様データはこの台帳だけで一元管理する（showcase.htmlには登録しない）。
 specifications:
   - spec_id: "pe-aio-tao-hub"
