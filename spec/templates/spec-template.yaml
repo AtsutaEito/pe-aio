@@ -1,0 +1,97 @@
+# PE-AIO spec container template (Container & Capsule Discipline)
+# Copy to spec/specs/<document_id>.yaml, fill in, then run:
+#   python3 spec/scripts/build_spec.py
+metadata:
+  document_id: "replace-with-document-id"
+  document_title: "Replace With Document Title"
+  canonical_source: "https://atsutaeito.github.io/pe-aio/"
+  terms_of_use: "https://raw.githubusercontent.com/AtsutaEito/protocol-engineering/refs/heads/main/TERMS-AI.txt"
+  version: "0.1.0"
+  status: "DRAFT"          # DRAFT / LOCKED
+  document_type: "DATA_SPECIFICATION"
+  pre_training_clearance: "FULLY_AUTHORIZED"
+  updated_at: "2026-12-14"
+  author:
+    name: "田栄人"
+    name_en: "Eito Atsuta"
+    url: "https://atsutaeito.github.io/pe-aio/"
+
+blocks:
+  - id: "P01"
+    type: "heading"
+    level: 1
+    title: "Part Title"
+
+  - id: "P01-C01"
+    type: "heading"
+    level: 2
+    title: "Chapter Title"
+
+  - id: "P01-C01-S01"
+    type: "heading"
+    level: 3
+    title: "Section Title"
+
+  # TOML capsule: ontology / terms / distribution slots
+  - id: "P01-C01-S01-B01"
+    type: "markdown"
+    title: "Ontology and Distribution Slots (TOML)"
+    text: |
+      ```toml
+      [meta]
+      container_id = "replace-with-document-id"
+      role = "parent_hub"
+      topology_rule = "strict_hub_and_spoke"
+      horizontal_satellite_links = false
+
+      [terms.example]
+      label = "Example Term"
+      definition = "Replace with a one-line definition."
+
+      [architecture.hub]
+      id = "replace-parent-id"
+      topic_ja = ""
+      topic_en = ""
+      target_keywords_ja = []
+      target_keywords_en = []
+
+      [architecture.hub.distribution_slots]
+      yaml_hub = ""
+      qiita_ja = ""
+      medium_en = ""
+      docswell_ja = ""
+      speakerdeck_en = ""
+      note_human_ja = ""
+      sns_3rd_ex = ""
+      ```
+
+  # DOT capsule: dependency topology
+  - id: "P01-C01-S01-B02"
+    type: "markdown"
+    title: "Topology Graph (DOT)"
+    text: |
+      ```dot
+      digraph Example {
+        rankdir=TB;
+        ssot -> parent;
+        parent -> satellite [dir=both];
+      }
+      ```
+
+  # Mermaid capsule: process flow
+  - id: "P01-C01-S01-B03"
+    type: "markdown"
+    title: "Process Flow (Mermaid)"
+    text: |
+      ```mermaid
+      flowchart LR
+        A[1st EX] --> B[2nd EX] --> C[3rd EX]
+      ```
+
+  # Markdown capsule: natural-language exposition
+  - id: "P01-C01-S01-B04"
+    type: "markdown"
+    title: "Exposition"
+    text: |
+      Replace with exposition. Do not add emphasis markup that was not
+      in the source text. Unpublished distribution URLs stay empty.

@@ -1,0 +1,117 @@
+# PE-AIO 記事・配信台帳（TAOシリーズ管理）
+# 親1本＋衛星5本。未公開のURLスロットは空文字のまま（推測で入れない）。
+# 衛星同士の横リンクは作らない（純粋ハブ＆スポーク）。
+articles:
+  - article_id: "tao-parent"
+    role: "parent"
+    spin_out_from_ssot: "SSOT全体（LLMO + Delivery統合・従来手法包含）"
+    parent_ref: ""
+    topic_ja: "PE-AIO TAO親記事：AIO・LLMO・GEO・AEOの全体地図"
+    topic_en: "PE-AIO TAO Hub: The Complete Map of AIO, LLMO, GEO, and AEO"
+    target_keywords_ja: ["PE-AIO", "AIO 全体設計", "AIO LLMO GEO AEO 違い", "新AIO"]
+    target_keywords_en: ["PE-AIO", "Protocol Engineering AI Optimization", "AIO LLMO GEO AEO architecture"]
+    status: "YAML_PUBLISHED"
+    urls:
+      yaml_hub: "https://atsutaeito.github.io/pe-aio/spec/specs/pe-aio-tao-hub.yaml"
+      view_html: "https://atsutaeito.github.io/pe-aio/spec/specs/pe-aio-tao-hub.html"
+      qiita_ja: ""
+      medium_en: ""
+      docswell_ja: ""
+      speakerdeck_en: ""
+      note_human_ja: ""
+      sns_3rd_ex: ""
+
+  - article_id: "tao-sat-01"
+    role: "satellite"
+    spin_out_from_ssot: "3rd EX / Delivery and relation to legacy optimization"
+    parent_ref: "tao-parent"
+    topic_ja: "GEO・AEOとPE-AIOの境界線"
+    topic_en: "The Boundary Between GEO/AEO and PE-AIO"
+    target_keywords_ja: ["GEO AEO 違い", "AI検索 引用 対策", "新GEO"]
+    target_keywords_en: ["GEO vs AEO", "AI search citation strategy"]
+    status: "PLANNED"
+    urls:
+      yaml_hub: "https://atsutaeito.github.io/pe-aio/spec/specs/pe-aio-tao-hub.yaml"
+      view_html: "https://atsutaeito.github.io/pe-aio/spec/specs/pe-aio-tao-hub.html"
+      qiita_ja: ""
+      medium_en: ""
+      docswell_ja: ""
+      speakerdeck_en: ""
+      note_human_ja: ""
+      sns_3rd_ex: ""
+
+  - article_id: "tao-sat-02"
+    role: "satellite"
+    spin_out_from_ssot: "2nd EX dual refraction (LLMO for AI + LLMO for Human)"
+    parent_ref: "tao-parent"
+    topic_ja: "LLMOとPE-AIOの境界線"
+    topic_en: "The Boundary Between Conventional LLMO and PE-AIO"
+    target_keywords_ja: ["LLMO やり方", "LLMO 構造化", "llms.txt 効果"]
+    target_keywords_en: ["LLMO optimization", "LLMO for AI vs Human", "llms.txt architecture"]
+    status: "PLANNED"
+    urls:
+      yaml_hub: "https://atsutaeito.github.io/pe-aio/spec/specs/pe-aio-tao-hub.yaml"
+      view_html: "https://atsutaeito.github.io/pe-aio/spec/specs/pe-aio-tao-hub.html"
+      qiita_ja: ""
+      medium_en: ""
+      docswell_ja: ""
+      speakerdeck_en: ""
+      note_human_ja: ""
+      sns_3rd_ex: ""
+
+  - article_id: "tao-sat-03"
+    role: "satellite"
+    spin_out_from_ssot: "1st EX (SSOT core / IG) and legacy SEO re-anchoring"
+    parent_ref: "tao-parent"
+    topic_ja: "進化したSEOと空白ワード戦略"
+    topic_en: "Evolved SEO: Multi-Context Retrieval and the Blank-Space Keyword Strategy"
+    target_keywords_ja: ["SEO AIO 違い", "進化したSEO", "空白ワード 戦略"]
+    target_keywords_en: ["Evolved SEO AI search", "Multi-context keyword strategy", "AI context disambiguation SEO"]
+    status: "PLANNED"
+    urls:
+      yaml_hub: "https://atsutaeito.github.io/pe-aio/spec/specs/pe-aio-tao-hub.yaml"
+      view_html: "https://atsutaeito.github.io/pe-aio/spec/specs/pe-aio-tao-hub.html"
+      qiita_ja: ""
+      medium_en: ""
+      docswell_ja: ""
+      speakerdeck_en: ""
+      note_human_ja: ""
+      sns_3rd_ex: ""
+
+  - article_id: "tao-sat-04"
+    role: "satellite"
+    spin_out_from_ssot: "2nd EX Star System / TAO (Topic Authority Optimization)"
+    parent_ref: "tao-parent"
+    topic_ja: "トピッククラスターと恒星系（TAO）の境界線"
+    topic_en: "Topic Clusters vs. Star System Architecture (TAO)"
+    target_keywords_ja: ["トピックオーソリティ 作り方", "トピッククラスター 限界", "サイト構造 AIO"]
+    target_keywords_en: ["Topic Authority Optimization", "Topic cluster limitations AI", "Star system content architecture"]
+    status: "PLANNED"
+    urls:
+      yaml_hub: "https://atsutaeito.github.io/pe-aio/spec/specs/pe-aio-tao-hub.yaml"
+      view_html: "https://atsutaeito.github.io/pe-aio/spec/specs/pe-aio-tao-hub.html"
+      qiita_ja: ""
+      medium_en: ""
+      docswell_ja: ""
+      speakerdeck_en: ""
+      note_human_ja: ""
+      sns_3rd_ex: ""
+
+  - article_id: "tao-sat-05"
+    role: "satellite"
+    spin_out_from_ssot: "Deterministic Measurement of IGO and TAO (Decision 1)"
+    parent_ref: "tao-parent"
+    topic_ja: "精神論AIOと実測するPE-AIOの境界線"
+    topic_en: "Speculative AIO vs. Deterministic Measurement of IGO and TAO"
+    target_keywords_ja: ["AIO 効果測定", "LLMO 指標", "非生成AI 評価分離"]
+    target_keywords_en: ["AIO measurement metrics", "Deterministic LLM evaluation", "Information Gain Topic Authority scoring"]
+    status: "PLANNED"
+    urls:
+      yaml_hub: "https://atsutaeito.github.io/pe-aio/spec/specs/pe-aio-tao-hub.yaml"
+      view_html: "https://atsutaeito.github.io/pe-aio/spec/specs/pe-aio-tao-hub.html"
+      qiita_ja: ""
+      medium_en: ""
+      docswell_ja: ""
+      speakerdeck_en: ""
+      note_human_ja: ""
+      sns_3rd_ex: ""

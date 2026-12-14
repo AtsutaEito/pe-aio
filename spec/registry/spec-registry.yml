@@ -1,0 +1,14 @@
+# PE-AIO Spec台帳（YAMLコンテナ管理）
+# spec/ 配下の仕様データはこの台帳だけで一元管理する（showcase.htmlには登録しない）。
+specifications:
+  - spec_id: "pe-aio-tao-hub"
+    document_id: "pe-aio-tao-hub"
+    title: "PE-AIO TAO Architecture: Boundary & Hub-and-Spoke Specification"
+    path: "spec/specs/pe-aio-tao-hub.yaml"
+    view_url: "https://atsutaeito.github.io/pe-aio/spec/specs/pe-aio-tao-hub.html"
+    yaml_url: "https://atsutaeito.github.io/pe-aio/spec/specs/pe-aio-tao-hub.yaml"
+    raw_url: "https://raw.githubusercontent.com/AtsutaEito/pe-aio/main/spec/specs/pe-aio-tao-hub.yaml"
+    version: "1.0.0"
+    status: "DRAFT"
+    inherits_ssot: "../index.html"
+    updated: "2026-12-14"

@@ -8,5 +8,7 @@
 - [PE-AIOトポロジー](https://atsutaeito.github.io/pe-aio/pe-aio-topology.html)
 - [PE-AIOトポロジー txt](https://atsutaeito.github.io/pe-aio/pe-aio-topology.txt)
 - [PE-AIOショーケース](https://atsutaeito.github.io/pe-aio/showcase.html)
+- [PE-AIO Spec（TAO）](https://atsutaeito.github.io/pe-aio/spec/)
+- [PE-AIO TAO Hub YAML](https://atsutaeito.github.io/pe-aio/spec/specs/pe-aio-tao-hub.yaml)
 - [用語集](https://atsutaeito.github.io/pe-aio/glossary.toml)
 - [プロフィール](https://atsutaeito.github.io/pe-aio/profile.toml)
