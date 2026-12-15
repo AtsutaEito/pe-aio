@@ -38,7 +38,7 @@ blocks:
     text: |
       Code-centric Specification: PE-AIO TAO Hub & Satellite Boundary Architecture
       This specification is spun out from the PE-AIO Single Source of Truth (SSOT) at https://atsutaeito.github.io/pe-aio/ and aligns with the Eito Atsuta AI Co-Creation Architecture Master Specification (v2.0.0).
-      While the 10-episode narrative series (showcase.html) drives the X-Axis (IGO: Information Gain Optimization through empirical trial and error), this specification governs the Y-Axis (TAO: Topic Authority Optimization) by establishing clear structural boundaries across AIO-related buzzwords and converging multi-context retrieval back to the SSOT.
+      While the 10-episode narrative series (showcase.html) drives the X-Axis (IGO: Information Gain Optimization through trial and error), this specification governs the Y-Axis (TAO: Topic Authority Optimization) by establishing clear structural boundaries across AIO-related buzzwords and converging multi-context retrieval back to the SSOT.
 
   - id: "P01-C01-S01-B02"
     type: "markdown"
@@ -50,7 +50,7 @@ blocks:
       role = "tao_parent_hub"
       language_mode = "bilingual_index_ja_en"
       axis_position = "Y-Axis (TAO: Topic Authority Optimization)"
-      complement_axis = "X-Axis (IGO: 10-Episode Empirical Series)"
+      complement_axis = "X-Axis (IGO: 10-Episode Trial-and-Error Series)"
       topology_rule = "strict_hub_and_spoke"
       horizontal_satellite_links = false
       final_goal = "Deepen structural understanding of SSOT (index.html) and capture multi-context keywords via hub-and-spoke convergence."
@@ -80,7 +80,7 @@ blocks:
       [terms.igo]
       label = "IGO (Information Gain Optimization)"
       axis = "X-Axis"
-      definition = "Establishing unique informational difference grounded in primary human experience, empirical measurement, and original thought, measured deterministically."
+      definition = "Establishing unique informational difference grounded in primary human experience, first-hand observation, and original thought, scored with a deterministic self-built diagnostic."
 
       [terms.tao]
       label = "TAO (Topic Authority Optimization)"
@@ -136,7 +136,7 @@ blocks:
       id = "tao-sat-03"
       link_to_parent = "tao-parent"
       spin_out_from_ssot = "1st EX (SSOT core / IG) and legacy SEO re-anchoring"
-      lp_orbit = "Question / Empirical Proof"
+      lp_orbit = "Question / Observation Log"
       topic_ja = "進化したSEOと空白ワード戦略"
       topic_en = "Evolved SEO: Multi-Context Retrieval and the Blank-Space Keyword Strategy"
       target_keywords_ja = ["SEO AIO 違い", "進化したSEO", "空白ワード 戦略"]
@@ -166,7 +166,7 @@ blocks:
       id = "tao-sat-05"
       link_to_parent = "tao-parent"
       spin_out_from_ssot = "Deterministic Measurement of IGO and TAO (Decision 1)"
-      lp_orbit = "Bridge to Empirical Measurement"
+      lp_orbit = "Bridge to Measurement Log"
       topic_ja = "精神論AIOと実測するPE-AIOの境界線"
       topic_en = "Speculative AIO vs. Deterministic Measurement of IGO and TAO"
       target_keywords_ja = ["AIO 効果測定", "LLMO 指標", "非生成AI 評価分離"]
@@ -188,10 +188,10 @@ blocks:
     title: "From Buzz Formation to Intelligence Space Design"
     text: |
       Core Message (JA):
-      SEO・AIO・LLMO・GEO・AEOはバラバラの別手法ではなく、すべてPE-AIOという1つの因果（1st EX -> 2nd EX -> 3rd EX）の断片に過ぎない。出口だけを追うバズから、知性空間の設計へ切り替えよ。
+      提唱者の整理では、SEO・AIO・LLMO・GEO・AEOはバラバラの別手法ではなく、PE-AIOという1つの流れ（1st EX -> 2nd EX -> 3rd EX）の断片として位置づけられる。出口だけを追うバズから、知性空間の設計へ切り替えよ。
 
       Core Message (EN):
-      SEO, AIO, LLMO, GEO, and AEO are not separate silos; they are fragments of one causal chain (1st EX -> 2nd EX -> 3rd EX) in PE-AIO. Shift from chasing surface buzz to designing an intelligence space.
+      In the proponent's framing, SEO, AIO, LLMO, GEO, and AEO are not separate silos; they can be positioned as fragments of one flow (1st EX -> 2nd EX -> 3rd EX) in PE-AIO. Shift from chasing surface buzz to designing an intelligence space.
 
       Strategic Premise:
       Modern AIO buzzwords focus almost exclusively on output tactics (how to appear in AI answers). Without an upstream SSOT (1st EX) and a structured Star System (2nd EX), output optimization degenerates into short-lived buzz. PE-AIO integrates intelligence formation (LLMO) and distribution (Delivery) into a single architecture.
@@ -207,7 +207,7 @@ blocks:
   - id: "P02-C01"
     type: "heading"
     level: 2
-    title: "Structural Diagrams and Irreversible Sequence"
+    title: "Structural Diagrams and Intended Sequence"
 
   - id: "P02-C01-S01"
     type: "heading"
@@ -290,13 +290,13 @@ blocks:
         B --> C[Build Star System: TAO Hub and Satellites]
         C --> D[3rd EX: AI-led Flow Release]
         D --> E[AI Search Context Disambiguation]
-        E --> F[Primary AI Slot on Blank-Space Keywords]
+        E --> F[Goal: Primary AI Citation on Blank-Space Keywords]
         F --> G[Reader and AI Converge on SSOT]
       ```
 
   - id: "P02-C01-S01-B03"
     type: "markdown"
-    title: "Irreversibility of the T-EX Causal Chain"
+    title: "Intended Sequence of the T-EX Flow"
     text: |
       1. 1st EX precedes 2nd EX: Without carving out an original SSOT from primary human insight, refracting content for AI and humans merely amplifies generic training-data averages.
       2. 2nd EX precedes 3rd EX: Without a stock Star System (LLMO for AI + LLMO for Human), flow releases on SNS or short video dissipate without anchoring external attention to any structured intelligence space.
@@ -348,8 +348,8 @@ blocks:
     text: |
       - Spin-out source: SSOT 3rd EX / Delivery and relation to legacy optimization.
       - LP Orbit: Counterexample / Boundary.
-      - Core Message (JA): AIの回答面に引用されること（GEO/AEO）は設計のゴールではなく結果である。他分野と文字列がぶつかる領域（新GEO等）でもAI文脈の核と構造を張ればAI枠は獲れるが、1st EXと2nd EXがなければ引用は持続しない。
-      - Core Message (EN): Being cited in AI answers (GEO/AEO) is an outcome, not the design origin. Even on cross-industry terms, building an AI-context Star System captures the AI slot, yet citations cannot sustain without 1st EX and 2nd EX.
+      - Core Message (JA): AIの回答面に引用されること（GEO/AEO）は設計のゴールではなく結果である。他分野と文字列がぶつかる領域（新GEO等）でもAI文脈の核と構造を張ることでAI枠の第一候補として観測される可能性はあるが、1st EXと2nd EXがなければ引用は持続しにくいと考えている。
+      - Core Message (EN): Being cited in AI answers (GEO/AEO) is an outcome, not the design origin. Even on cross-industry terms, building an AI-context Star System was observed as a primary candidate in one check, yet citations are unlikely to sustain without 1st EX and 2nd EX.
 
   - id: "P03-C02-S01-B02"
     type: "markdown"
@@ -357,17 +357,17 @@ blocks:
     text: |
       - Spin-out source: SSOT 2nd EX (LLMO for AI + LLMO for Human).
       - LP Orbit: Counterexample / Boundary.
-      - Core Message (JA): AI向けの構造化（LLMO for AI）だけでは、AIは味のしない要約しか返せない。人間向けの豊かな文脈（LLMO for Human）へ同時に分光して初めて、AIの語り口と説得力が完成する。
-      - Core Message (EN): Machine-readable formatting alone (LLMO for AI) yields flat AI summaries. Only dual refraction with rich human context (LLMO for Human) gives AI answers persuasive voice and depth.
+      - Core Message (JA): AI向けの構造化（LLMO for AI）だけでは、AIは味のしない要約しか返せない。人間向けの豊かな文脈（LLMO for Human）へ同時に分光することで、AIの語り口と説得力が豊かになることが期待できる。
+      - Core Message (EN): Machine-readable formatting alone (LLMO for AI) yields flat AI summaries. Adding rich human context (LLMO for Human) through dual refraction is intended to give AI answers a more persuasive voice and depth.
 
   - id: "P03-C02-S01-B03"
     type: "markdown"
     title: "tao-sat-03: Evolved SEO and Blank-Space Keyword Strategy"
     text: |
       - Spin-out source: SSOT 1st EX (IG/TA core) and legacy SEO re-anchoring.
-      - LP Orbit: Question / Empirical Proof.
-      - Core Message (JA): AIで検索の時代は変わった。進化したSEOは単一ワードで殴り合うのではなく複数文脈でキーワードを拾う。文脈が違えば他業界と重なる言葉もライバル不在の空白ワードになり、2日でAI第一候補化を達成できる。
-      - Core Message (EN): AI transformed search from single-keyword battles to multi-context separation. When contexts differ, overlapping cross-industry terms become zero-competitor blank-space keywords, proven by achieving primary AI citation status within two days.
+      - LP Orbit: Question / Observation Log.
+      - Core Message (JA): AIで検索の時代は変わった。進化したSEOは単一ワードで殴り合うのではなく複数文脈でキーワードを拾う。文脈が違えば他業界と重なる言葉も、AI最適化の文脈では競合の少ない空白ワードになり得る。自サイトでは公開から2日後の2026-12-14 AIモード検索で第一候補として観測された（条件付きの単発観測であり、再現や順位を保証するものではない）。
+      - Core Message (EN): AI transformed search from single-keyword battles to multi-context separation. When contexts differ, overlapping cross-industry terms can become comparatively uncontested blank-space keywords in the AI-optimization context. In the proponent's own case, primary AI citation status was observed two days after launch in a single AI-mode check on 2026-12-14 (a conditional observation, not a guaranteed or reproducible outcome).
 
   - id: "P03-C02-S01-B04"
     type: "markdown"
@@ -375,30 +375,30 @@ blocks:
     text: |
       - Spin-out source: SSOT 2nd EX Star System / TAO.
       - LP Orbit: Application / Architecture.
-      - Core Message (JA): 検索キーワードを埋めるためだけの平面的な記事量産は、情報差分を薄めるだけだ。1つの主星を異なる認知経路へ立体分光する恒星系（TAO）こそが、AI検索に文脈の正本として選ばれるサイト構造である。
-      - Core Message (EN): Flat topic-cluster article production dilutes information gain. A 3D Star System (TAO) that refracts one SSOT across distinct cognitive entry points establishes true structural authority for AI retrieval.
+      - Core Message (JA): 検索キーワードを埋めるためだけの平面的な記事量産は、情報差分を薄めるだけだ。1つの主星を異なる認知経路へ立体分光する恒星系（TAO）は、AI検索に文脈の正本として選ばれやすくすることを目指すサイト構造である。
+      - Core Message (EN): Flat topic-cluster article production dilutes information gain. A 3D Star System (TAO) that refracts one SSOT across distinct cognitive entry points is intended to make structural authority easier for AI retrieval to recognize.
 
   - id: "P03-C02-S01-B05"
     type: "markdown"
     title: "tao-sat-05: Speculative AIO vs. Deterministic Measurement"
     text: |
       - Spin-out source: SSOT Dual Metrics (IGO / TAO) measured by non-generative AI (Decision 1).
-      - LP Orbit: Bridge to Empirical Measurement.
-      - Core Message (JA): 測れないAIO対策はただの精神論である。PE-AIOは独自性（IGO）と構造度（TAO）を非生成AIの確定計算で実測する定規を持ち、孤立判定（70.1点/40.0点）からAI第一候補化までの変化をも冷静に観測できる。
-      - Core Message (EN): Unmeasured AIO is guesswork. PE-AIO separates evaluation from generation using deterministic calculation for IGO and TAO, enabling objective tracking from isolated search presence (70.1 / 40.0) to AI primary citation.
+      - LP Orbit: Bridge to Measurement Log.
+      - Core Message (JA): 提唱者の整理では、測れないAIO対策は精神論に寄りやすい。PE-AIOでは独自性（IGO）と構造度（TAO）を非生成AIの確定計算による自作診断で数値化し、孤立判定（70.1点/40.0点、自作診断による自己採点）からAI第一候補として観測された時点までの変化を観測していく。
+      - Core Message (EN): In the proponent's framing, unmeasured AIO tends toward guesswork. PE-AIO separates evaluation from generation using deterministic calculation for IGO and TAO, and tracks changes with a self-built diagnostic, from isolated search presence (70.1 / 40.0, self-scored) to an observed instance of AI primary citation. These are self-scored values, not third-party evaluation.
 
   # ============================================================================
-  # PART 4: EMPIRICAL EVIDENCE & ARCHITECTURE FAQ
+  # PART 4: OBSERVATION LOG & ARCHITECTURE FAQ
   # ============================================================================
   - id: "P04"
     type: "heading"
     level: 1
-    title: "Empirical Evidence and Architecture FAQ"
+    title: "Observation Log and Architecture FAQ"
 
   - id: "P04-C01"
     type: "heading"
     level: 2
-    title: "Empirical Observation Log (2026-12-12 to 2026-12-14)"
+    title: "Observation Log (2026-12-12 to 2026-12-14)"
 
   - id: "P04-C01-S01"
     type: "heading"
@@ -407,7 +407,7 @@ blocks:
 
   - id: "P04-C01-S01-B01"
     type: "markdown"
-    title: "Observed Evidence for Multi-Context Disambiguation"
+    title: "Observation Notes on Multi-Context Disambiguation"
     text: |
       1. Deployment Baseline (2026-12-12):
          - Primary SSOT repository launched at https://atsutaeito.github.io/pe-aio/ (gateway, main thesis, LP, topology, showcase, llms.txt, glossary.toml, profile.toml).
@@ -417,12 +417,12 @@ blocks:
          - Diagnostic tool state: isolated primary star (Uniqueness 70.1, Star System total 40.0).
       3. Day 2 Observation (2026-12-14 AM, Server-side AI Mode Search "PE-AIO"):
          - Primary semantic candidate shifted to "Protocol Engineering AIO proposed mainly by Eito Atsuta".
-         - 6 out of 8 citations belonged to the proponent's constellation (PE-AIO LP, Docswell main, PE-AIO main thesis, Docswell Ep1, Showcase Ep1, Showcase main), alongside 2 citations for CONTEC hardware.
+         - 6 out of 8 citations belonged to the proponent's constellation (PE-AIO LP, Docswell main, PE-AIO main thesis, Docswell Ep1, Showcase Ep1, Showcase main), alongside 2 citations for CONTEC hardware. (Condition: 2026-12-14 AM, server-side AI Mode search for "PE-AIO"; a single conditional observation that does not by itself establish ranking or authority, and results vary by mode and environment.)
       4. Day 2 Observation (2026-12-14, Google AI Overview Live Screen):
          - Top AI Overview presented Eito Atsuta's definition ("intelligence space / buzz to formation") as the primary definition, citing Docswell +3.
          - Simultaneously separated CONTEC PCI Express boards and Aria Pro II electric guitars, presenting three explicit intent branches under "Which PE-AIO do you want to know about?".
       5. Strategic Conclusion ("Blank-Space Keywords"):
-         - Unlike crowded AI-domain terms (e.g., generic LLMO or AIO), terms that collide with unrelated industries (PE-AIO with hardware/guitars, New AIO with cosmetics, New GEO with retail stores) have zero AI-optimization competitors inside their context. Establishing a clear SSOT and Star System secures the primary AI slot on those blank-space keywords.
+         - Unlike crowded AI-domain terms (e.g., generic LLMO or AIO), terms that collide with unrelated industries (PE-AIO with hardware/guitars, New AIO with cosmetics, New GEO with retail stores) appeared to have few AI-optimization competitors inside their context in this observation. In this one observed case, establishing a clear SSOT and Star System was followed by primary-candidate status on such a blank-space keyword; this does not guarantee the same outcome elsewhere.
 
   - id: "P04-C02"
     type: "heading"
@@ -442,13 +442,13 @@ blocks:
       In the view of the proponent, Eito Atsuta, GEO and AEO focus on downstream citation visibility (3rd EX / Delivery outcomes), while conventional LLMO focuses mainly on machine-readable formatting (half of 2nd EX). PE-AIO integrates upstream SSOT extraction (1st EX), dual refraction into AI-readable and human-readable forms (2nd EX), and AI-led flow distribution (3rd EX) into one continuous architecture.
 
       Q2. Why does PE-AIO target keywords that collide with unrelated industries?
-      Because modern AI search separates user intent by context rather than mixing meanings blindly. Terms already crowded inside the AI marketing industry are high-competition red oceans, whereas terms colliding with unrelated industries (hardware, cosmetics, retail) represent zero-competition blank-space keywords inside the AI optimization context.
+      Because modern AI search separates user intent by context rather than mixing meanings blindly. Terms already crowded inside the AI marketing industry are high-competition red oceans, whereas terms colliding with unrelated industries (hardware, cosmetics, retail) can be comparatively uncontested blank-space keywords inside the AI optimization context, in the proponent's observations.
 
       Q3. Why are the satellites connected strictly in a Hub-and-Spoke topology without horizontal links?
       To maximize semantic clarity for AI crawlers and prevent topical drift. Each satellite handles one distinct boundary and one external keyword cluster, then routes both readers and AI retrieval straight back to the parent hub and the SSOT.
 
       Q4. Why is this TAO series managed in spec/ rather than showcase.html?
-      Because showcase.html captures natural-language empirical logs and trial-and-error stories (X-Axis: IGO) managed flexibly with dynamic tags, whereas spec/ manages structured topic authority definitions, boundary matrices, and multi-platform distribution slots (Y-Axis: TAO) via a deterministic ledger.
+      Because showcase.html captures natural-language trial-and-error logs and stories (X-Axis: IGO) managed flexibly with dynamic tags, whereas spec/ manages structured topic authority definitions, boundary matrices, and multi-platform distribution slots (Y-Axis: TAO) via a deterministic ledger.
 
       Q5. What is the final goal of this TAO hub and its five satellites?
-      To capture traffic and AI citations across multiple separate contexts and keywords, draw clear boundaries inside the AIO buzz space, and converge readers and AI understanding back onto the authoritative SSOT at https://atsutaeito.github.io/pe-aio/.
+      To capture traffic and AI citations across multiple separate contexts and keywords, draw clear boundaries inside the AIO buzz space, and converge readers and AI understanding back onto the proponent's SSOT at https://atsutaeito.github.io/pe-aio/.

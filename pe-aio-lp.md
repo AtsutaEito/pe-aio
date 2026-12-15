@@ -410,7 +410,7 @@ footer{padding:70px 0 110px;text-align:center;color:var(--muted)}
     </p>
     <p class="lead">
       人間の注目を集めるために情報を発信するのではなく、<br>
-      <strong>AIに発見・理解・再構成される</strong><br>
+      <strong>AIに発見・理解・再構成されることを目指す</strong><br>
       <span class="cosmic-emphasis">「知性の空間」を惑星系</span>に例えて考え方をお伝えしていきます。
     </p>
 
@@ -425,11 +425,11 @@ footer{padding:70px 0 110px;text-align:center;color:var(--muted)}
       </a>
       <a class="message-item" href="#prism">
         <span>03｜PRISM STRATEGY</span>
-        <strong>人間は「知性の核（0→1）」をつくる。広げるのはAIの仕事。</strong>
+        <strong>人間は「知性の核（0→1）」をつくる。広げる作業はAIと分担する。</strong>
       </a>
       <a class="message-item" href="#ai-space">
         <span>04｜AI KNOWLEDGE SPACE</span>
-        <strong>AIが「意味の固まり」を発見する</strong>
+        <strong>AIが「意味の固まり」を発見しやすくする</strong>
       </a>
       <a class="message-item" href="#pe-aio">
         <span>05｜INTELLIGENCE PIPELINE</span>
@@ -441,17 +441,19 @@ footer{padding:70px 0 110px;text-align:center;color:var(--muted)}
       </a>
       <a class="message-item" href="#vision">
         <span>07｜VISION</span>
-        <strong>AIが語り始める。その結果、人間が新しい知性を発見する。</strong>
+        <strong>AIが語り始める可能性。その先で、人間が新しい知性を発見する。</strong>
       </a>
     </div>
 
     <div style="background-color: #0f172a; border: 2px solid #3b82f6; border-radius: 8px; padding: 30px; text-align: center; margin: 32px 0; font-family: -apple-system, BlinkMacSystemFont, sans-serif; box-shadow: 0 4px 12px rgba(59, 130, 246, 0.15);" id="diagnostic">
       <strong style="color: #3b82f6; font-size: 1.3rem; display: block; margin-bottom: 12px; letter-spacing: 0.05em;">[FREE DIAGNOSIS]</strong>
-      <p style="color: #e2e8f0; font-size: 1.1rem; margin-top: 0; margin-bottom: 12px; font-weight: bold;">知性の価値を診断します。</p>
+      <p style="color: #e2e8f0; font-size: 1.1rem; margin-top: 0; margin-bottom: 12px; font-weight: bold;">知性の見え方を一緒に確認します。</p>
       <p style="color: #94a3b8; font-size: 0.9rem; line-height: 1.7; margin-bottom: 24px;">
         「唯一性という観点からの自社のポテンシャル診断」<br>
         「現状サイトのAIからの見え方」から、<br>
-        「これからの知性の構造化」の方向性を可視化します。
+        「これからの知性の構造化」の方向性を整理してお伝えします。<br>
+        ※自作診断による参考値です。効果を保証するものではありません。<br>
+        ※提唱者は1968年生まれの非エンジニアで、PE-AIOを実践中です。
       </p>
       <a href="mailto:atsuta.eito@gmail.com" style="display: inline-block; background-color: transparent; border: 1px solid #3b82f6; color: #3b82f6 !important; text-decoration: none; padding: 12px 28px; border-radius: 4px; font-weight: bold; font-size: 0.95rem; transition: all 0.2s;" onmouseover="this.style.backgroundColor='#3b82f6'; this.style.color='#ffffff';" onmouseout="this.style.backgroundColor='transparent'; this.style.color='#3b82f6';">
         知性の同期、ここから開始 ── メールで無料診断を申し込む
@@ -481,7 +483,7 @@ footer{padding:70px 0 110px;text-align:center;color:var(--muted)}
         <tr><td><b>目的</b><br>話題をつくり、人間の注目を集める</td><td><b>目的</b><br>知性を構造化し、AIにも人間にも発見される知識空間をつくる</td></tr>
         <tr><td><b>中心</b><br>一つ一つの目立つコンテンツ</td><td><b>中心</b><br>知性の核と、それを深める意味のネットワーク</td></tr>
         <tr><td><b>広がり</b><br>拡散・バズ・リンクによって外へ広がる</td><td><b>広がり</b><br>問い、定義、具体例、応用、異なる認知経路へ広がる</td></tr>
-        <tr><td><b>AIとの関係</b><br>AIを情報発信や検索のための道具として使う</td><td><b>AIとの関係</b><br>AIが情報群を発見し、意味を理解・再構成する空間をつくる</td></tr>
+        <tr><td><b>AIとの関係</b><br>AIを情報発信や検索のための道具として使う</td><td><b>AIとの関係</b><br>AIが情報群を発見し、意味を理解・再構成しやすくする空間づくりを目指す</td></tr>
       </tbody>
     </table>
   </div>
@@ -547,22 +549,22 @@ footer{padding:70px 0 110px;text-align:center;color:var(--muted)}
 
 <section class="section" id="prism">
   <div class="kicker">03｜PRISM STRATEGY</div>
-  <h2>人間は「知性の核（0→1）」をつくる。広げるのはAIの仕事。</h2>
+  <h2>人間は「知性の核（0→1）」をつくる。広げる作業はAIと分担する。</h2>
   <p>
     「ブログも動画もスライドも作らなきゃ…」と悩む必要はありません。<br>
-    あなたの会社のノウハウを「1つの知性」としてまとめるだけで、あとはAIが自動でマルチに分光してくれます。
+    あなたの会社のノウハウを「1つの知性」としてまとめ、それをAIと一緒に媒体ごとの形へ分光していく手順です。人間が核を確認し、AIが下書きと変換を担います。
   </p>
 
   <div class="compare">
     <article class="card">
       <h3>人間が見るもの</h3>
       <div class="flow"><span class="node">スライド</span><span class="node">音声</span><span class="node">動画</span><span class="node">解説</span></div>
-      <p>スライド作成、音声解説、動画の解説へAIが自動展開し、誰にでも直感的に伝わる形へ翻訳します。</p>
+      <p>スライド、音声解説、動画の解説へ展開する下書きをAIが作り、伝わりやすい形への翻訳を支援します。</p>
     </article>
     <article class="card">
       <h3>AIが読むもの</h3>
       <div class="flow"><span class="node">定義</span><span class="node">構造</span><span class="node">データ</span><span class="node">逆提案</span></div>
-      <p>「どんな構造で書けばAIに最も届くか？」という最適なデータ構造をAI自身が逆提案してくれます。</p>
+      <p>「どんな構造で書けばAIに届きやすいか？」というデータ構造の逆提案をAIが出します。最終判断は人間が行います。</p>
     </article>
   </div>
 
@@ -602,7 +604,7 @@ footer{padding:70px 0 110px;text-align:center;color:var(--muted)}
   </div>
 
   <p style="text-align: center; margin: 24px 0 10px; color: var(--muted);">
-    人間は知性を生み出すことに集中し、翻訳と拡散は、どんどん賢くなるAIに全部任せてしまいましょう。
+    人間は知性を生み出すことに集中し、翻訳と拡散のうち任せられる部分はAIに任せ、人間は核と最終判断を担いましょう。
   </p>
 
   <div class="pipeline"><div><b>知性</b>一つの核</div><div><b>分光</b>入口を変える</div><div><b>衛星</b>切り口を増やす</div><div><b>接続</b>意味を結ぶ</div><div><b>空間</b>全体として深まる</div></div>
@@ -666,7 +668,7 @@ footer{padding:70px 0 110px;text-align:center;color:var(--muted)}
 
 <section class="section" id="ai-space">
   <div class="kicker">04｜AI KNOWLEDGE SPACE</div>
-  <h2>AIが「意味の固まり」を発見する</h2>
+  <h2>AIが「意味の固まり」を発見しやすくする</h2>
   <p>
     人間は、目立つもの、話題になっているものを見つけやすい。
     AIはそれとは異なる方法で情報を横断できる。
@@ -783,7 +785,7 @@ footer{padding:70px 0 110px;text-align:center;color:var(--muted)}
   <p>
     一つの記事をバズらせることだけが、知性を社会へ届ける方法ではない。
     自分の知性を構造化し、主星を定め、そこから衛星を増やし、それぞれを異なる媒体へ変換する。
-    そうしてAIが発見・理解・再構成できる知識空間を先に形成しておく。
+    そうしてAIが発見・理解・再構成しやすい知識空間を先に形成しておくことを目指します。
   </p>
 
   <div class="quote">
@@ -794,8 +796,8 @@ footer{padding:70px 0 110px;text-align:center;color:var(--muted)}
   <div class="cta">
     <h3>あなたも「話題」ではなく「知性」をつくる</h3>
     <p>
-      主星となる知性の核をつくり、衛星へ知性を流し込み、AIに発見・理解・再構成される知性空間を構築する。
-      これが、AI時代の新しい情報発信です。
+      主星となる知性の核をつくり、衛星へ知性を流し込み、AIに発見・理解・再構成されやすい知性空間を構築することを目指します。
+      これが、AI時代の情報発信の考え方です。
     </p>
     <a href="https://atsutaeito.github.io/protocol-engineering/pe-aio-topology.html" target="_blank" rel="noopener">PE-AIOの構造を見る →</a>
     <a href="https://atsutaeito.github.io/protocol-engineering/pe-aio.html" target="_blank" rel="noopener">恒星系（スターシステム）創成 →</a>
