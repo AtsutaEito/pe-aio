@@ -38,3 +38,9 @@ spec/
 
 - ゲートウェイ `index.md` のカード群から `spec/`（TAO）へリンクカード1本を張り、孤立させない。
 - `spec/index.md` からゲートウェイ（`../`）とショーケース（`../showcase.html`）へ戻りリンクを張る。
+
+## en/（英語版）
+
+- `en/index.html` は英語統合SSOT（Chapter 1〜4統合）。ヘッダーのリンクは `showcase.html` と `https://atsutaeito.github.io/protocol-engineering-spec/` のみ。
+- `en/showcase.html` は英語ショーケース。今後の Medium・Speaker Deck 投稿の追加は `en/posts.json`（上が最新・降順）のみを更新する。
+- `en/` は日本の記事進行や `spec/` 台帳とは完全に独立して扱う。

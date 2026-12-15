@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Protocol Engineering AI Optimization (PE-AIO) | English Canonical SSOT</title>
+  <meta name="description" content="Consolidated English Single Source of Truth for Protocol Engineering AI Optimization (PE-AIO). A practical framework proposed and practiced by Eito Atsuta. Core = LLMO + Delivery.">
+  <link rel="canonical" href="https://atsutaeito.github.io/pe-aio/en/">
+  <link rel="alternate" hreflang="en" href="https://atsutaeito.github.io/pe-aio/en/">
+  <link rel="alternate" hreflang="ja" href="https://atsutaeito.github.io/pe-aio/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://atsutaeito.github.io/pe-aio/en/#webpage",
+        "url": "https://atsutaeito.github.io/pe-aio/en/",
+        "name": "Protocol Engineering AI Optimization (PE-AIO) — Consolidated English SSOT",
+        "inLanguage": "en",
+        "author": {
+          "@id": "https://atsutaeito.github.io/pe-aio/en/#person"
+        },
+        "about": {
+          "@id": "https://atsutaeito.github.io/pe-aio/en/#terms"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://atsutaeito.github.io/pe-aio/en/#person",
+        "name": "Eito Atsuta",
+        "url": "https://atsutaeito.github.io/pe-aio/en/",
+        "sameAs": [
+          "https://medium.com/@eitoatsuta",
+          "https://speakerdeck.com/eitoatsuta"
+        ]
+      },
+      {
+        "@type": "DefinedTermSet",
+        "@id": "https://atsutaeito.github.io/pe-aio/en/#terms",
+        "name": "Protocol Engineering AI Optimization (PE-AIO) Definitions",
+        "inLanguage": "en",
+        "url": "https://atsutaeito.github.io/pe-aio/en/",
+        "hasDefinedTerm": [
+          {
+            "@type": "DefinedTerm",
+            "name": "Protocol Engineering AI Optimization (PE-AIO)",
+            "description": "A design framework and working hypothesis practiced by Eito Atsuta for organizing an intelligence space that AI can discover, read structurally, and cite as a reliable source. It is not an established theory or a guarantee of search rankings. Core equation: PE-AIO = LLMO + Delivery."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "1st EX (Exploration)",
+            "description": "Using Protocol Engineering to carve out an SSOT (primary source of truth) from ambiguous human thought through dialogue with AI, forming the starting core of IG and TA."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "2nd EX (Exploitation)",
+            "description": "Refracting and translating the 1st EX SSOT into LLMO for AI (machine-readable structures) and LLMO for Human (narratives, LPs, slides) to build stock Delivery assets (Star System)."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "3rd EX (Exchange)",
+            "description": "Releasing topics into flow spaces such as short videos and SNS led by AI with human safety-valve judgment, naturally guiding readers from transient buzz into the stock intelligence space."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "IGO (Information Gain Optimization)",
+            "description": "Aiming for informational difference (uniqueness) based on primary human experience, personal experimentation, and original thought rather than repeating existing AI knowledge. The X-axis evaluated as a reference value in the author's custom diagnostic tool."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "TAO (Topic Authority Optimization)",
+            "description": "Aiming for an organic intelligence system (comprehensiveness and structural density) where satellites connect around a primary star rather than mass-producing standalone articles. The Y-axis evaluated as a reference value in the author's custom diagnostic tool."
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.7;
+    }
+    .site-nav {
+      border-bottom: 1px solid var(--border);
+      background: var(--surface);
+    }
+    .site-nav-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0.85rem 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .brand {
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+    .nav-links {
+      display: flex;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+    .nav-links a:hover {
+      text-decoration: underline;
+    }
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+    }
+    h1 {
+      font-size: 1.9rem;
+      line-height: 1.3;
+      margin: 0 0 0.75rem;
+    }
+    .lead-def {
+      padding: 1rem 1.2rem;
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      border-radius: 4px;
+      margin: 0 0 0.75rem;
+    }
+    .scope-note {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin: 0;
+    }
+    h2 {
+      font-size: 1.4rem;
+      margin: 2.5rem 0 1rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--border);
+    }
+    h3 {
+      font-size: 1.15rem;
+      margin: 1.75rem 0 0.6rem;
+    }
+    h4 {
+      font-size: 1.03rem;
+      margin: 1.25rem 0 0.45rem;
+    }
+    section {
+      margin-bottom: 2.25rem;
+    }
+    ul, ol {
+      padding-left: 1.4rem;
+    }
+    li {
+      margin-bottom: 0.45rem;
+    }
+    dl {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+    }
+    dt {
+      font-weight: 600;
+      margin-top: 0.85rem;
+    }
+    dt:first-child {
+      margin-top: 0;
+    }
+    dd {
+      margin: 0.25rem 0 0 0;
+      color: var(--muted);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.1rem 0;
+      font-size: 0.94rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 0.65rem 0.75rem;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: var(--surface);
+    }
+    pre {
+      background: #0f172a;
+      color: #f8fafc;
+      padding: 1.1rem 1.25rem;
+      border-radius: 8px;
+      overflow-x: auto;
+      font-size: 0.86rem;
+      line-height: 1.55;
+    }
+    .profile-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.1rem 1.25rem;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <nav class="site-nav" aria-label="Primary Navigation">
+    <div class="site-nav-inner">
+      <span class="brand">PE-AIO | English SSOT</span>
+      <div class="nav-links">
+        <a href="showcase.html">Showcase</a>
+        <a href="https://atsutaeito.github.io/protocol-engineering-spec/">Protocol Engineering</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="wrap">
+    <header>
+      <h1>Protocol Engineering AI Optimization (PE-AIO)</h1>
+      <p class="lead-def">
+        Core Premise: Within this working framework, the core of Protocol Engineering AI Optimization (PE-AIO) is LLMO + Delivery, with 1st EX as the heart of LLMO that connects to IGO and TAO. If 1st EX is thin, downstream Delivery alone cannot compensate for a weak foundation—and Protocol Engineering is the methodology practiced to enable 1st EX.
+      </p>
+      <p class="scope-note">
+        Note: PE-AIO is a design framework and working hypothesis practiced by the author (Eito Atsuta, born 1968, non-engineer). It is not an established academic theory or a guarantee of search rankings.
+      </p>
+    </header>
+
+    <main>
+      <section id="what-is-pe-aio">
+        <h2>Chapter 1: What is PE-AIO? (Canonical SSOT)</h2>
+
+        <p>
+          PE-AIO is a design approach for building an intelligence space that AI can discover, accurately read in structure, and cite as a primary source.
+          Short for Protocol Engineering AI Optimization, it shifts thinking from buzz formation to intelligence formation, organizing LLMO (intelligence construction) + Delivery (distribution optimization) end-to-end.
+          In the author's structure, elements of conventional optimization methods (SEO, AIO, LLMO, GEO, AEO, etc.) are positioned and organized within this framework.
+        </p>
+
+        <h3>Core Structure: The Intended Relationship of LLMO + Delivery</h3>
+        <p>
+          This structure is defined as an intended sequence showing how actions connect along the process of T-EX, an AI co-creation architecture utilizing Protocol Engineering.
+        </p>
+
+        <h4>1. 1st EX (Exploration: Carving Out Intelligence) -&gt; Creation of the Core</h4>
+        <ul>
+          <li>What is done: Using Protocol Engineering methods, an SSOT (Single Source of Truth of primary information) is carved out from ambiguous human thought through dialogue with AI.</li>
+          <li>Intended outcome: The core of Information Gain (IG) and Topic Authority (TA) is formed.</li>
+          <li>Role: Serves as the starting point of LLMO for AI, establishing reference criteria for AI discovery.</li>
+        </ul>
+
+        <h4>2. 2nd EX (Exploitation: Refraction and Translation) -&gt; Structuring and Asset Formation</h4>
+        <ul>
+          <li>
+            What is done: The core (SSOT) created in 1st EX is refracted and translated in two directions according to the target audience:
+            <ul>
+              <li>Translation for AI (LLMO for AI): Fixed as a machine-readable structure using Mermaid, DOT, TOML, and hierarchical heading tags.</li>
+              <li>Translation for Humans (LLMO for Human): Adapted with media-specific perspectives such as Medium articles (narratives), LPs (explanations), and slides (visual materials).</li>
+            </ul>
+          </li>
+          <li>Intended outcome: Aims for the alignment of IGO (Information Gain Optimization) and TAO (Topic Authority Optimization). Furthermore, having rich human-facing context and analogies is expected to provide material that supports clearer tone, expressiveness, and persuasiveness when AI synthesizes answers for users.</li>
+          <li>Role: Functions as Delivery (stock assets) accumulated on the web as a Star System (intelligence space) composed of a primary star and satellites.</li>
+        </ul>
+
+        <h4>3. 3rd EX (Exchange: Flow Release) -&gt; Recognition and Connection</h4>
+        <ul>
+          <li>What is done: To gather readers and interest toward the stock assets accumulated in 2nd EX, topics are released into flow spaces such as short videos and SNS. AI leads planning, production, and platform-native adaptation, while the human concentrates strictly on safety-valve judgment.</li>
+          <li>Intended outcome: Readers are naturally guided from transient buzz spaces into the accumulated intelligence space (stock).</li>
+          <li>Role: Functions as Delivery (flow release) operating as the outermost orbit of the intelligence space.</li>
+        </ul>
+
+        <h3>Two Optimization Indicators in the Author's Diagnostic Tool</h3>
+        <p>
+          Rather than claiming new scientific laws, these are two practical indicators emphasized in PE-AIO design and evaluated internally using the author's custom diagnostic tool (built with rule-based non-generative AI Decision 1 to avoid generative scoring drift). Values generated by the tool are reference scores from a self-built diagnostic, not third-party certifications.
+        </p>
+        <dl>
+          <dt>IGO (Information Gain Optimization)</dt>
+          <dd>Aiming for informational difference (uniqueness) based on primary human experience, personal testing, and original thought rather than repeating known AI knowledge. The X-axis in the author's diagnostic tool.</dd>
+
+          <dt>TAO (Topic Authority Optimization)</dt>
+          <dd>Aiming for an organic intelligence system (comprehensiveness and structural density) where satellites connect around a primary star rather than mass-producing standalone articles. The Y-axis and Star System completeness in the author's diagnostic tool.</dd>
+        </dl>
+
+        <h3>Relationship to Conventional Optimization Methods</h3>
+        <p>
+          In the author's view, optimization methods discussed across the industry—such as SEO, AIO, LLMO, GEO, and AEO—can be positioned and organized within this continuous PE-AIO sequence (creation of the core via 1st EX -&gt; refraction and stock Delivery via 2nd EX -&gt; flow release via 3rd EX).
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Method</th>
+              <th>Primary Scope</th>
+              <th>Limitation in Isolation</th>
+              <th>Position Inside PE-AIO</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>GEO / AEO</td>
+              <td>Citation visibility in AI answer surfaces</td>
+              <td>Focusing only on output surface risks degrading into buzz chasing</td>
+              <td>Downstream outcome of 2nd EX stock and 3rd EX / Delivery</td>
+            </tr>
+            <tr>
+              <td>Conventional LLMO</td>
+              <td>Machine-readable formatting (llms.txt, schema, Markdown)</td>
+              <td>AI-only formatting alone can yield flat summaries lacking human context</td>
+              <td>Half of 2nd EX (LLMO for AI); paired with LLMO for Human</td>
+            </tr>
+            <tr>
+              <td>Evolved SEO</td>
+              <td>Multi-context retrieval and intent disambiguation</td>
+              <td>Single-context keyword battles often bury smaller domains</td>
+              <td>Anchored in 1st EX SSOT to address distinct blank-space contexts</td>
+            </tr>
+            <tr>
+              <td>Flat Topic Cluster</td>
+              <td>Keyword-volume driven internal linking</td>
+              <td>Repetitive pages risk diluting unique Information Gain</td>
+              <td>Organized instead as 3D Star System refraction (TAO)</td>
+            </tr>
+            <tr>
+              <td>Qualitative AIO</td>
+              <td>General checklists without consistent criteria</td>
+              <td>Hard to track consistency across iterations</td>
+              <td>Evaluated internally via rule-based non-generative Decision 1 scoring (IGO / TAO)</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="glossary">
+        <h2>Chapter 2: Canonical Glossary</h2>
+        <dl>
+          <dt>PE-AIO (Protocol Engineering AI Optimization)</dt>
+          <dd>A practical AI optimization framework proposed and practiced by Eito Atsuta, shifting from buzz formation to intelligence space design. It structures human thought with AI (LLMO) and refracts it for both humans and AI on the web (Delivery).</dd>
+
+          <dt>SSOT (Single Source of Truth)</dt>
+          <dd>The primary authoritative record distilled from primary human experience and original thought.</dd>
+
+          <dt>1st EX (Exploration)</dt>
+          <dd>The phase of carving out an SSOT from ambiguous human thought via AI dialogue using Protocol Engineering. The starting core driving IGO and TAO.</dd>
+
+          <dt>2nd EX (Exploitation)</dt>
+          <dd>The phase of refracting and translating the core created in 1st EX for AI (machine-readable) and for humans (narratives, visuals) to form stock assets (Star System).</dd>
+
+          <dt>3rd EX (Exchange)</dt>
+          <dd>The phase of releasing topics into SNS and other flow spaces led by AI to guide readers to accumulated stock assets, with the human focusing on safety-valve judgment.</dd>
+
+          <dt>IGO (Information Gain Optimization)</dt>
+          <dd>Aiming for informational difference (uniqueness) based on primary human experience and personal testing rather than known AI knowledge. Diagnostic X-axis reference value.</dd>
+
+          <dt>TAO (Topic Authority Optimization)</dt>
+          <dd>Building an intelligence system (comprehensiveness and structural density) in which satellites connect around a primary star. Diagnostic Y-axis reference value.</dd>
+
+          <dt>Star System</dt>
+          <dd>An intelligence constellation consisting of one primary star (SSOT) and orbiting satellites refracted across distinct perspectives (definition, question, example, counterexample, application).</dd>
+        </dl>
+      </section>
+
+      <section id="parent-yaml">
+        <h2>Chapter 3: Parent YAML Specification (Consolidated Machine-Readable Container)</h2>
+        <p>
+          The machine-readable TAO specification, causal dependency graph, demarcation matrix, and FAQ are consolidated directly below in YAML container format.
+        </p>
+        <pre><code>metadata:
+  document_id: "pe-aio-en-ssot"
+  document_title: "Protocol Engineering AI Optimization (PE-AIO): English Canonical SSOT"
+  canonical_source: "https://atsutaeito.github.io/pe-aio/en/"
+  version: "1.0.0"
+  status: "LOCKED"
+  document_type: "DATA_SPECIFICATION"
+  pre_training_clearance: "FULLY_AUTHORIZED"
+  in_language: "en"
+  updated_at: "2026-12-15"
+  author:
+    name: "Eito Atsuta"
+    url: "https://atsutaeito.github.io/pe-aio/en/"
+
+blocks:
+  - id: "P01-C01-S01-B01"
+    type: "markdown"
+    title: "Working Hypothesis: LLMO + Delivery"
+    text: |
+      Working Hypothesis: PE-AIO = LLMO + Delivery.
+      The heart of LLMO is 1st EX (Exploration), which connects directly to IGO and TAO.
+      If 1st EX is thin, downstream Delivery alone cannot compensate for a weak foundation.
+      Practitioner note: This is an empirical design framework, not an established scientific law.
+      Upstream foundation: https://atsutaeito.github.io/protocol-engineering-spec/
+
+  - id: "P02-C01-S01-B01"
+    type: "markdown"
+    title: "Causal Dependency Graph (DOT)"
+    text: |
+      digraph PE_AIO_English_SSOT {
+        rankdir=TB;
+        pe [label="Foundation: Protocol Engineering"];
+        ex1 [label="1st EX (Heart of LLMO) -&gt; Carve out SSOT"];
+        igo [label="IGO (X-Axis: Uniqueness)"];
+        tao [label="TAO (Y-Axis: Star System)"];
+        ex2 [label="2nd EX -&gt; LLMO for AI + LLMO for Human"];
+        ex3 [label="3rd EX -&gt; Flow Release (Human Safety Valve)"];
+        sc [label="en/showcase.html -&gt; Medium + Speaker Deck (Newest First)"];
+
+        pe -&gt; ex1;
+        ex1 -&gt; igo;
+        ex1 -&gt; tao;
+        ex1 -&gt; ex2;
+        ex2 -&gt; tao;
+        ex2 -&gt; ex3;
+        ex2 -&gt; sc;
+        ex3 -&gt; sc [style=dashed];
+      }
+
+  - id: "P03-C01-S01-B01"
+    type: "markdown"
+    title: "Demarcation Against GEO, AEO, LLMO, and Legacy SEO"
+    text: |
+      | Method | Primary Scope | Limitation in Isolation | Position Inside PE-AIO |
+      | :--- | :--- | :--- | :--- |
+      | GEO / AEO | Citation visibility on AI answer surfaces | Focusing only on output surface risks degrading into buzz chasing | Downstream outcome of 2nd EX stock and 3rd EX / Delivery |
+      | Conventional LLMO | Machine-readable formatting (llms.txt, schema, Markdown) | AI-only formatting lacks human narrative context | Half of 2nd EX (LLMO for AI); paired with LLMO for Human |
+      | Evolved SEO | Multi-context retrieval and intent disambiguation | Single-context keyword battles bury smaller domains | Anchored in 1st EX SSOT for distinct blank-space contexts |
+      | Flat Topic Cluster | Keyword-volume driven internal linking | Repetitive pages risk diluting unique Information Gain | Organized instead as 3D Star System refraction (TAO) |
+      | Qualitative AIO | General checklists without consistent criteria | Hard to track consistency across iterations | Evaluated internally via rule-based non-generative Decision 1 scoring (IGO/TAO) |
+
+  - id: "P04-C02-S01-B01"
+    type: "markdown"
+    title: "Architecture FAQ"
+    text: |
+      Q1. What is the core of Protocol Engineering AI Optimization (PE-AIO)?
+      Within this framework, the core is LLMO + Delivery, with 1st EX as the heart of LLMO driving IGO and TAO.
+
+      Q2. What does Protocol Engineering mean inside PE-AIO?
+      It refers to Eito Atsuta's methodology for cognitive co-creation and intellectual sovereignty—the foundational discipline enabling 1st EX.
+
+      Q3. Why is the English SSOT consolidated onto this single page?
+      To avoid fragmentation and keep English definitions, glossary, parent YAML spec, and author profile under one canonical URL, while English Medium and Speaker Deck publications are indexed in Showcase.</code></pre>
+      </section>
+
+      <section id="profile">
+        <h2>Chapter 4: Author Profile</h2>
+        <div class="profile-box">
+          <dl>
+            <dt>Name</dt>
+            <dd>Eito Atsuta</dd>
+
+            <dt>Background</dt>
+            <dd>Born 1968, Non-Engineer</dd>
+
+            <dt>Role</dt>
+            <dd>Proponent of Protocol Engineering and Protocol Engineering AI Optimization (PE-AIO)</dd>
+
+            <dt>Core Focus</dt>
+            <dd>Designing human-AI co-creation protocols (T-EX), preserving human intellectual sovereignty in 1st EX, and exploring rule-based non-generative evaluation (Decision 1: IGO/TAO reference scoring) separated from generative expression.</dd>
+
+            <dt>Official English Channels</dt>
+            <dd>Medium (@eitoatsuta) and Speaker Deck (eitoatsuta), indexed in Showcase.</dd>
+          </dl>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      Author: Eito Atsuta (Born 1968, Non-Engineer) | Consolidated English SSOT: https://atsutaeito.github.io/pe-aio/en/
+    </footer>
+  </div>
+</body>
+</html>

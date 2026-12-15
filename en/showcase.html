@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PE-AIO English Showcase | Medium &amp; Speaker Deck</title>
+  <meta name="description" content="Dynamic index of PE-AIO English articles on Medium and slide decks on Speaker Deck, ordered newest first.">
+  <link rel="canonical" href="https://atsutaeito.github.io/pe-aio/en/showcase.html">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://atsutaeito.github.io/pe-aio/en/showcase.html#collection",
+        "url": "https://atsutaeito.github.io/pe-aio/en/showcase.html",
+        "name": "PE-AIO English Showcase — Medium & Speaker Deck",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@id": "https://atsutaeito.github.io/pe-aio/en/#webpage"
+        },
+        "author": {
+          "@id": "https://atsutaeito.github.io/pe-aio/en/#person"
+        },
+        "mainEntity": {
+          "@id": "https://atsutaeito.github.io/pe-aio/en/showcase.html#english-feed"
+        }
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://atsutaeito.github.io/pe-aio/en/showcase.html#english-feed",
+        "name": "PE-AIO English Articles and Slides (Newest First)",
+        "itemListOrder": "https://schema.org/ItemListOrderDescending",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Non-Generative AI Judgment and Three-Party Implementation of the PE-AIO Diagnostic System",
+            "url": "https://medium.com/@eitoatsuta/non-generative-ai-judgment-and-three-party-implementation-of-the-pe-aio-diagnostic-system-ec740c87a905"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "The PE-AIO Framework (Episode 1 English Slides)",
+            "url": "https://speakerdeck.com/eitoatsuta/the-pe-aio-framework"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #1d4ed8;
+      --badge-medium: #0f766e;
+      --badge-deck: #4338ca;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.7;
+    }
+    .site-nav {
+      border-bottom: 1px solid var(--border);
+      background: var(--surface);
+    }
+    .site-nav-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0.85rem 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .brand {
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+    .nav-links {
+      display: flex;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+    .nav-links a:hover {
+      text-decoration: underline;
+    }
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.75rem;
+    }
+    h1 {
+      font-size: 1.8rem;
+      line-height: 1.3;
+      margin: 0 0 0.5rem;
+    }
+    .lead {
+      margin: 0;
+      color: var(--muted);
+    }
+    .cms-controls {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin: 0 0 1.25rem;
+    }
+    .filter-btn {
+      padding: 0.45rem 0.9rem;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: var(--surface);
+      color: var(--text);
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+    .filter-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+    .post-list {
+      display: grid;
+      gap: 1rem;
+    }
+    .post-card {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.1rem 1.25rem;
+      background: #ffffff;
+    }
+    .post-meta {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 0.45rem;
+    }
+    .badge {
+      display: inline-block;
+      padding: 0.15rem 0.55rem;
+      border-radius: 4px;
+      color: #ffffff;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+    .badge-medium { background: var(--badge-medium); }
+    .badge-deck { background: var(--badge-deck); }
+    .post-title {
+      margin: 0 0 0.4rem;
+      font-size: 1.1rem;
+    }
+    .post-title a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .post-title a:hover {
+      text-decoration: underline;
+    }
+    .post-summary {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <nav class="site-nav" aria-label="Primary Navigation">
+    <div class="site-nav-inner">
+      <span class="brand">PE-AIO | English Showcase</span>
+      <div class="nav-links">
+        <a href="./">English SSOT</a>
+        <a href="https://atsutaeito.github.io/protocol-engineering-spec/">Protocol Engineering</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="wrap">
+    <header>
+      <h1>English Publications: Medium &amp; Speaker Deck</h1>
+      <p class="lead">
+        English articles on Medium and slide decks on Speaker Deck are indexed here in descending order (newest on top).
+      </p>
+    </header>
+
+    <main>
+      <div class="cms-controls" role="group" aria-label="Filter English publications by platform">
+        <button type="button" class="filter-btn active" data-filter="all">All</button>
+        <button type="button" class="filter-btn" data-filter="Medium">Medium</button>
+        <button type="button" class="filter-btn" data-filter="Speaker Deck">Speaker Deck</button>
+      </div>
+      <div id="cms-post-list" class="post-list"></div>
+    </main>
+
+    <footer>
+      Author: Eito Atsuta (Born 1968, Non-Engineer) | English SSOT: https://atsutaeito.github.io/pe-aio/en/
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var INITIAL_POSTS = [
+        {
+          id: "ep01-medium",
+          date: "2026-12-12",
+          platform: "Medium",
+          series: "X-Axis (IGO) Ep01",
+          title: "Non-Generative AI Judgment and Three-Party Implementation of the PE-AIO Diagnostic System",
+          url: "https://medium.com/@eitoatsuta/non-generative-ai-judgment-and-three-party-implementation-of-the-pe-aio-diagnostic-system-ec740c87a905",
+          summary: "English practice record on separating rule-based evaluation from generative expression to address 77-100 scoring drift."
+        },
+        {
+          id: "ep01-speakerdeck",
+          date: "2026-12-12",
+          platform: "Speaker Deck",
+          series: "X-Axis (IGO) Ep01",
+          title: "The PE-AIO Framework (Episode 1 English Slides)",
+          url: "https://speakerdeck.com/eitoatsuta/the-pe-aio-framework",
+          summary: "8-page English visual slide deck covering the PE-AIO diagnostic architecture and three-party implementation."
+        }
+      ];
+
+      var listEl = document.getElementById("cms-post-list");
+      var filterBtns = document.querySelectorAll(".filter-btn");
+      var currentFilter = "all";
+      var allPosts = [];
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      function sortNewestFirst(posts) {
+        return posts.slice().sort(function (a, b) {
+          var da = new Date(a.date || "1970-01-01").getTime();
+          var db = new Date(b.date || "1970-01-01").getTime();
+          return db - da;
+        });
+      }
+
+      function render() {
+        var filtered = allPosts.filter(function (item) {
+          return currentFilter === "all" || item.platform === currentFilter;
+        });
+
+        if (filtered.length === 0) {
+          listEl.innerHTML = "<p>No publications match the selected filter yet.</p>";
+          return;
+        }
+
+        listEl.innerHTML = filtered.map(function (item) {
+          var badgeClass = item.platform === "Speaker Deck" ? "badge badge-deck" : "badge badge-medium";
+          return (
+            '<article class="post-card">' +
+              '<div class="post-meta">' +
+                '<span class="' + badgeClass + '">' + escapeHtml(item.platform) + "</span>" +
+                "<span>" + escapeHtml(item.date) + "</span>" +
+                (item.series ? "<span>| " + escapeHtml(item.series) + "</span>" : "") +
+              "</div>" +
+              '<h2 class="post-title"><a href="' + escapeHtml(item.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(item.title) + "</a></h2>" +
+              '<p class="post-summary">' + escapeHtml(item.summary) + "</p>" +
+            "</article>"
+          );
+        }).join("");
+      }
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          filterBtns.forEach(function (b) { b.classList.remove("active"); });
+          btn.classList.add("active");
+          currentFilter = btn.getAttribute("data-filter");
+          render();
+        });
+      });
+
+      fetch("posts.json", { cache: "no-store" })
+        .then(function (res) {
+          if (!res.ok) throw new Error("Failed to load posts.json");
+          return res.json();
+        })
+        .then(function (data) {
+          allPosts = sortNewestFirst(Array.isArray(data) ? data : INITIAL_POSTS);
+          render();
+        })
+        .catch(function () {
+          allPosts = sortNewestFirst(INITIAL_POSTS);
+          render();
+        });
+    })();
+  </script>
+</body>
+</html>
