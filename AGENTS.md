@@ -10,6 +10,8 @@
 
 - `igo.md`（公開URL: `igo.html`）はIGO（Information Gain Optimization）の定義ページ。確定版本文・Mermaid図・見出し構造は書き換えず、強調記号を追加しない。
 
+- `tao.md`（公開URL: `tao.html`）はTAO（Topic Authority Optimization）の定義ページ。確定版本文・Mermaid図・見出し構造は書き換えず、強調記号を追加しない。
+
 ## spec/ フォルダ構成
 
 ```text
