@@ -156,6 +156,7 @@ body{background:#070d24;font-family:sans-serif;margin:0}
 <a class="card" href="spec/"><b>PE-AIO Spec（TAO）</b><span>Y軸・知性空間マッピング／仕様台帳</span></a>
 <a class="card" href="https://raw.githubusercontent.com/AtsutaEito/pe-aio/main/glossary.toml"><b>用語集</b><span>TOML・随時更新</span></a>
 <a class="card" href="https://raw.githubusercontent.com/AtsutaEito/pe-aio/main/profile.toml"><b>プロフィール</b><span>田栄人（Eito Atsuta）</span></a>
+<a class="card" href="igo.html"><b>IGOとは</b><span>情報価値を高め正しく伝える考え方</span></a>
 <a class="card" href="en/"><b>English SSOT (EN)</b><span>Protocol Engineering AI Optimization（英語正本）</span></a>
 </div>
 <div class="prop">提唱者：田栄人（Eito Atsuta）</div>

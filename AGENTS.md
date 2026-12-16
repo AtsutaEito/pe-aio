@@ -8,6 +8,8 @@
 - `showcase.md`（公開URL: `showcase.html`）はX軸（IGO：インフォメーションゲイン最適化）領域。自然言語による試行錯誤・実測ログを、既存CMS構造（`_posts/`）と動的タグ絞り込みで柔軟に管理する。TAOシリーズ（親1＋衛星5）および仕様データは `showcase.html` に一切登録しない。
 - `spec/` はY軸（TAO：トピックオーソリティ最適化）領域。体系化・構造化・境界線定義を担い、TAOシリーズと仕様データのすべてを `spec/` 配下の台帳のみで一元管理する。
 
+- `igo.md`（公開URL: `igo.html`）はIGO（Information Gain Optimization）の定義ページ。確定版本文・Mermaid図・見出し構造は書き換えず、強調記号を追加しない。
+
 ## spec/ フォルダ構成
 
 ```text
