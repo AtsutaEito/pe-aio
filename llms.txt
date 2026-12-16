@@ -3,12 +3,19 @@
 > Protocol Engineering AIO gateway and showcase. Proponent: Eito Atsuta (田栄人).
 
 ## Pages
+- [PE-AIOゲートウェイ（SSOT）](https://atsutaeito.github.io/pe-aio/)
 - [PE-AIO本論](https://atsutaeito.github.io/pe-aio/pe-aio.html)
 - [PE-AIO LP](https://atsutaeito.github.io/pe-aio/pe-aio-lp.html)
 - [PE-AIOトポロジー](https://atsutaeito.github.io/pe-aio/pe-aio-topology.html)
 - [PE-AIOトポロジー txt](https://atsutaeito.github.io/pe-aio/pe-aio-topology.txt)
+- [IGOとは](https://atsutaeito.github.io/pe-aio/igo.html)
+- [TAOとは](https://atsutaeito.github.io/pe-aio/tao.html)
 - [PE-AIOショーケース](https://atsutaeito.github.io/pe-aio/showcase.html)
+- [PE-AIOショーケース第1話](https://atsutaeito.github.io/pe-aio/showcase/ep01.html)
+- [PE-AIOショーケース第2話](https://atsutaeito.github.io/pe-aio/showcase/ep02.html)
 - [PE-AIO Spec（TAO）](https://atsutaeito.github.io/pe-aio/spec/)
 - [PE-AIO TAO Hub YAML](https://atsutaeito.github.io/pe-aio/spec/specs/pe-aio-tao-hub.yaml)
 - [用語集](https://atsutaeito.github.io/pe-aio/glossary.toml)
 - [プロフィール](https://atsutaeito.github.io/pe-aio/profile.toml)
+- [English SSOT](https://atsutaeito.github.io/pe-aio/en/)
+- [English Showcase](https://atsutaeito.github.io/pe-aio/en/showcase.html)
