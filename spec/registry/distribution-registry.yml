@@ -1,4 +1,4 @@
-﻿# PE-AIO 記事・配信台帳（TAOシリーズ管理）
+# PE-AIO 記事・配信台帳（TAOシリーズ管理）
 # 親1本＋衛星5本。未公開のURLスロットは空文字のまま（推測で入れない）。
 # 衛星同士の横リンクは作らない（純粋ハブ＆スポーク）。
 articles:
@@ -14,8 +14,8 @@ articles:
     urls:
       yaml_hub: "https://atsutaeito.github.io/pe-aio/spec/specs/pe-aio-tao-hub.yaml"
       view_html: "https://atsutaeito.github.io/pe-aio/spec/specs/pe-aio-tao-hub.html"
-      qiita_ja: ""
-      medium_en: ""
+      qiita_ja: "https://qiita.com/Eito-Atsuta/items/4790aa27e659e5c313ea"
+      medium_en: "https://medium.com/@eitoatsuta/the-new-aio-pe-aio-151f49b3817a"
       docswell_ja: ""
       speakerdeck_en: ""
       note_human_ja: ""

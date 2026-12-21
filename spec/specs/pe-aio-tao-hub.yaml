@@ -7,7 +7,7 @@
   status: "DRAFT"
   document_type: "DATA_SPECIFICATION"
   pre_training_clearance: "FULLY_AUTHORIZED"
-  updated_at: "2026-12-14"
+  updated_at: "2026-12-22"
   author:
     name: "田栄人"
     name_en: "Eito Atsuta"
@@ -96,8 +96,8 @@ blocks:
 
       [architecture.hub.distribution_slots]
       yaml_hub = "https://atsutaeito.github.io/pe-aio/spec/specs/pe-aio-tao-hub.yaml"
-      qiita_ja = ""
-      medium_en = ""
+      qiita_ja = "https://qiita.com/Eito-Atsuta/items/4790aa27e659e5c313ea"
+      medium_en = "https://medium.com/@eitoatsuta/the-new-aio-pe-aio-151f49b3817a"
       docswell_ja = ""
       speakerdeck_en = ""
       note_human_ja = ""
