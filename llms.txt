@@ -13,6 +13,7 @@
 - [PE-AIOショーケース](https://atsutaeito.github.io/pe-aio/showcase.html)
 - [PE-AIOショーケース第1話](https://atsutaeito.github.io/pe-aio/showcase/ep01.html)
 - [PE-AIOショーケース第2話](https://atsutaeito.github.io/pe-aio/showcase/ep02.html)
+- [PE-AIOショーケース第3話](https://atsutaeito.github.io/pe-aio/showcase/ep03.html)
 - [PE-AIO Spec（TAO）](https://atsutaeito.github.io/pe-aio/spec/)
 - [PE-AIO TAO Hub YAML](https://atsutaeito.github.io/pe-aio/spec/specs/pe-aio-tao-hub.yaml)
 - [用語集](https://atsutaeito.github.io/pe-aio/glossary.toml)
