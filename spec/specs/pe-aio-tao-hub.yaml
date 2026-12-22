@@ -235,7 +235,7 @@ blocks:
           ssot_1st  [label="1st EX\nSSOT Extraction / IG & TA Core", fillcolor="#e2e8f0"];
           ssot_2nd  [label="2nd EX\nDual Refraction (AI & Human)\nStar System", fillcolor="#e2e8f0"];
           ssot_3rd  [label="3rd EX / Delivery\nFlow Release & External Connection", fillcolor="#e2e8f0"];
-          ssot_rule [label="Dual Metrics\nIGO & PE-TAO (Non-Generative AI)", fillcolor="#e2e8f0"];
+          ssot_rule [label="Dual Metrics\nPE-IGO & PE-TAO (Non-Generative AI)", fillcolor="#e2e8f0"];
         }
 
         subgraph cluster_tao {
