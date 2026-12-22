@@ -2,7 +2,7 @@
 # 定義は移行対象ページ pe-aio.html「用語マップ：独自造語 ↔ 操作的定義」から引用
 [meta]
 title = "PE-AIO用語集"
-updated = "2026-12-12"
+updated = "2026-12-22"
 source = "pe-aio.html 用語マップ"
 
 [[term]]
@@ -54,3 +54,23 @@ source = "pe-aio-topology.txt"
 name = "寄り添い工学"
 definition = "AIの物理的性質を前提とし、話題作りの弊害を抑制し、知性づくりを中心とした同期状態を維持し続けるための基底思想。"
 source = "pe-aio-topology.txt"
+
+[[term]]
+name = "PE-IGO"
+definition = "Protocol Engineering Information Gain Optimization。日本語圏のIGOに対応する英語圏表記。既存SEO/GEOツールの機能名 Information Gain Optimization とは別物である。"
+source = "pe-aio/en/ (JA: IGO ⇔ EN: PE-IGO)"
+
+[[term]]
+name = "PE-TAO"
+definition = "Protocol Engineering Topic Authority Optimization。日本語圏のTAOに対応する英語圏表記。既存SEO/GEOツールの機能名 Topic Authority Optimization とは別物である。"
+source = "pe-aio/en/ (JA: TAO ⇔ EN: PE-TAO)"
+
+[[term]]
+name = "W-EX"
+definition = "W-EX（ダブレックス）= Exploration + Exploitation。探査（Exploration）と活用（Exploitation）の二相を連動させるAI共創アーキテクチャ。正本: https://atsutaeito.github.io/ai-co-creation/w-ex"
+source = "ai-co-creation/w-ex.md"
+
+[[term]]
+name = "T-EX"
+definition = "T-EX（トリプレックス）= Exploration / Exploitation / Exchange。探査・活用・交換の三相構成（間にExternal Audit）でAI共創を進める全体設計。正本: https://atsutaeito.github.io/protocol-engineering-spec/"
+source = "protocol-engineering-spec (master specification YAML v1.1.0)"
