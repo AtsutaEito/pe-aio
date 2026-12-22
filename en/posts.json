@@ -3,7 +3,7 @@
     "id": "ep02-medium",
     "date": "2026-12-22",
     "platform": "Medium",
-    "series": "X-Axis (IGO) Ep02",
+    "series": "X-Axis (PE-IGO) Ep02",
     "title": "Gemini Decision 1 and the True Four Quadrants: Recording the First Reference Score of 81.5 for PE-AIO",
     "url": "https://medium.com/@eitoatsuta/gemini-decision-1-and-the-true-four-quadrants-recording-the-first-reference-score-of-81-5-da048f8a9bad",
     "summary": "How a non-text-generating AI (Gemini Decision 1) was run via Google AI Studio's free tier API on Google Colab to apply the \"True Four Quadrants\" design and record an initial reference score of 81.5 — self-scored, non-academic field notes."
@@ -12,16 +12,16 @@
     "id": "shin-aio-medium",
     "date": "2026-12-16",
     "platform": "Medium",
-    "series": "Y-Axis (TAO) Parent",
+    "series": "Y-Axis (PE-TAO) Parent",
     "title": "The New AIO — PE-AIO",
     "url": "https://medium.com/@eitoatsuta/the-new-aio-pe-aio-151f49b3817a",
-    "summary": "English edition of the New AIO parent article: intellectual-space design integrating LLMO and Delivery, with boundary lines for GEO, LLMO, SEO, clusters, and measurement."
+    "summary": "Overview of the New AIO (PE-AIO / PE-TAO parent): intellectual-space design integrating LLMO and Delivery, with boundary lines for GEO, LLMO, SEO, clusters, and measurement — practice-based field notes, not an established theory."
   },
   {
     "id": "ep01-medium",
     "date": "2026-12-12",
     "platform": "Medium",
-    "series": "X-Axis (IGO) Ep01",
+    "series": "X-Axis (PE-IGO) Ep01",
     "title": "Non-Generative AI Judgment and Three-Party Implementation of the PE-AIO Diagnostic System",
     "url": "https://medium.com/@eitoatsuta/non-generative-ai-judgment-and-three-party-implementation-of-the-pe-aio-diagnostic-system-ec740c87a905",
     "summary": "English practice record on separating rule-based evaluation from generative expression to address 77-100 scoring drift."
@@ -30,7 +30,7 @@
     "id": "ep01-speakerdeck",
     "date": "2026-12-12",
     "platform": "Speaker Deck",
-    "series": "X-Axis (IGO) Ep01",
+    "series": "X-Axis (PE-IGO) Ep01",
     "title": "The PE-AIO Framework (Episode 1 English Slides)",
     "url": "https://speakerdeck.com/eitoatsuta/the-pe-aio-framework",
     "summary": "8-page English visual slide deck covering the PE-AIO diagnostic architecture and three-party implementation."
